@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-23T21:18:34+00:00",
- "mode": "upcoming",
+ "generated_at": "2026-11-28T21:03:51+00:00",
+ "mode": "replay",
  "profiles_generated_at": "2026-11-23T21:18:34+00:00",
  "profile_source": "espn+asa",
  "xg_available": true,
  "match": {
-  "id": "401933725",
-  "date": "2026-11-28T03:00Z",
-  "home": "Real Salt Lake",
-  "away": "Vancouver Whitecaps",
-  "rsl_is_home": true,
+  "id": "401933717",
+  "date": "2026-12-03T02:00Z",
+  "home": "Vancouver Whitecaps",
+  "away": "Real Salt Lake",
+  "rsl_is_home": false,
   "opponent": "Vancouver Whitecaps",
   "stage": "playoff"
  },
