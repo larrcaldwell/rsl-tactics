@@ -1,0 +1,61 @@
+{
+ "id": "401933724",
+ "date": "2026-11-28T19:30Z",
+ "stage": "playoff",
+ "home": "Houston Dynamo FC",
+ "away": "San Jose Earthquakes",
+ "hs": 3,
+ "as": 2,
+ "stats": {
+  "home": {
+   "possession_pct": 45.9,
+   "shots": 15.0,
+   "shots_on_target": 7.0,
+   "xg": null,
+   "passes": 375.0,
+   "pass_accuracy_pct": 80.0,
+   "long_balls": 44.0,
+   "crosses": 16.0,
+   "crosses_completed": 2.0,
+   "corners": 6.0,
+   "attack_side": {
+    "left_pct": null,
+    "center_pct": null,
+    "right_pct": null
+   },
+   "final_third_entries": null,
+   "box_touches": null,
+   "tackles": 20.0,
+   "interceptions": 7.0,
+   "fouls": 13.0,
+   "saves": 2.0,
+   "blocked_shots": 2.0,
+   "clearances": 26.0
+  },
+  "away": {
+   "possession_pct": 54.1,
+   "shots": 11.0,
+   "shots_on_target": 4.0,
+   "xg": null,
+   "passes": 448.0,
+   "pass_accuracy_pct": 90.0,
+   "long_balls": 52.0,
+   "crosses": 18.0,
+   "crosses_completed": 3.0,
+   "corners": 2.0,
+   "attack_side": {
+    "left_pct": null,
+    "center_pct": null,
+    "right_pct": null
+   },
+   "final_third_entries": null,
+   "box_touches": null,
+   "tackles": 9.0,
+   "interceptions": 7.0,
+   "fouls": 13.0,
+   "saves": 4.0,
+   "blocked_shots": 5.0,
+   "clearances": 17.0
+  }
+ }
+}

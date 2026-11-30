@@ -1,0 +1,61 @@
+{
+ "id": "401933717",
+ "date": "2026-12-03T02:00Z",
+ "stage": "playoff",
+ "home": "Vancouver Whitecaps",
+ "away": "Real Salt Lake",
+ "hs": 0,
+ "as": 0,
+ "stats": {
+  "home": {
+   "possession_pct": null,
+   "shots": null,
+   "shots_on_target": null,
+   "xg": null,
+   "passes": null,
+   "pass_accuracy_pct": null,
+   "long_balls": null,
+   "crosses": null,
+   "crosses_completed": null,
+   "corners": null,
+   "attack_side": {
+    "left_pct": null,
+    "center_pct": null,
+    "right_pct": null
+   },
+   "final_third_entries": null,
+   "box_touches": null,
+   "tackles": null,
+   "interceptions": null,
+   "fouls": null,
+   "saves": null,
+   "blocked_shots": null,
+   "clearances": null
+  },
+  "away": {
+   "possession_pct": null,
+   "shots": null,
+   "shots_on_target": null,
+   "xg": null,
+   "passes": null,
+   "pass_accuracy_pct": null,
+   "long_balls": null,
+   "crosses": null,
+   "crosses_completed": null,
+   "corners": null,
+   "attack_side": {
+    "left_pct": null,
+    "center_pct": null,
+    "right_pct": null
+   },
+   "final_third_entries": null,
+   "box_touches": null,
+   "tackles": null,
+   "interceptions": null,
+   "fouls": null,
+   "saves": null,
+   "blocked_shots": null,
+   "clearances": null
+  }
+ }
+}
