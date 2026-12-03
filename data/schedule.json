@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:15:08+00:00",
+ "generated_at": "2026-12-03T12:52:30+00:00",
  "season": 2026,
  "matches": [
   {
@@ -445,31 +445,19 @@
    "name": "STATUS_FULL_TIME",
    "hs": 0,
    "as": 1
-  },
-  {
-   "id": "401933717",
-   "date": "2026-12-03T02:00Z",
-   "stage": "playoff",
-   "season_slug": "western-conference-playoffs---round-one",
-   "home": "Vancouver Whitecaps",
-   "away": "Real Salt Lake",
-   "state": "post",
-   "name": "STATUS_CANCELED",
-   "hs": 0,
-   "as": 0
   }
  ],
  "next": null,
  "last_completed": {
-  "id": "401933717",
-  "date": "2026-12-03T02:00Z",
+  "id": "401933725",
+  "date": "2026-11-28T03:00Z",
   "stage": "playoff",
   "season_slug": "western-conference-playoffs---round-one",
-  "home": "Vancouver Whitecaps",
-  "away": "Real Salt Lake",
+  "home": "Real Salt Lake",
+  "away": "Vancouver Whitecaps",
   "state": "post",
-  "name": "STATUS_CANCELED",
+  "name": "STATUS_FULL_TIME",
   "hs": 0,
-  "as": 0
+  "as": 1
  }
 }

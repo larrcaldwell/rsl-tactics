@@ -8,9 +8,9 @@
   },
   "espn": {
    "ok": true,
-   "last_ok": "2026-12-02T08:15:08+00:00",
+   "last_ok": "2026-12-03T12:52:30+00:00",
    "last_fail": "2026-11-09T05:57:50+00:00",
-   "detail": "schedule 38 RSL matches"
+   "detail": "schedule 37 RSL matches"
   },
   "fotmob": {
    "ok": false,
@@ -26,12 +26,6 @@
   }
  },
  "events": [
-  {
-   "t": "2026-11-09T05:57:50+00:00",
-   "source": "fotmob",
-   "ok": false,
-   "detail": "list index out of range"
-  },
   {
    "t": "2026-11-09T05:57:50+00:00",
    "source": "api-football",
@@ -385,7 +379,13 @@
    "source": "espn",
    "ok": true,
    "detail": "schedule 38 RSL matches"
+  },
+  {
+   "t": "2026-12-03T12:52:30+00:00",
+   "source": "espn",
+   "ok": true,
+   "detail": "schedule 37 RSL matches"
   }
  ],
- "updated_at": "2026-12-02T08:15:08+00:00"
+ "updated_at": "2026-12-03T12:52:30+00:00"
 }
