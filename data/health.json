@@ -2,15 +2,15 @@
  "sources": {
   "asa": {
    "ok": true,
-   "last_ok": "2026-11-30T22:30:20+00:00",
+   "last_ok": "2026-12-07T22:50:15+00:00",
    "last_fail": null,
    "detail": "30 teams"
   },
   "espn": {
    "ok": true,
-   "last_ok": "2026-12-06T18:52:02+00:00",
+   "last_ok": "2026-12-07T22:50:12+00:00",
    "last_fail": "2026-11-09T05:57:50+00:00",
-   "detail": "schedule 37 RSL matches"
+   "detail": "539 events"
   },
   "fotmob": {
    "ok": false,
@@ -26,24 +26,6 @@
   }
  },
  "events": [
-  {
-   "t": "2026-11-09T06:03:08+00:00",
-   "source": "espn",
-   "ok": true,
-   "detail": "Seattle Sounders FC v LAFC: parsed 15 stats; missing none; raw stat names saved"
-  },
-  {
-   "t": "2026-11-09T06:03:08+00:00",
-   "source": "fotmob",
-   "ok": false,
-   "detail": "HTTP 404 for https://www.fotmob.com/api/matches"
-  },
-  {
-   "t": "2026-11-09T06:03:08+00:00",
-   "source": "api-football",
-   "ok": false,
-   "detail": "API_FOOTBALL_KEY secret not set (optional backup)"
-  },
   {
    "t": "2026-11-09T06:04:12+00:00",
    "source": "espn",
@@ -385,7 +367,25 @@
    "source": "espn",
    "ok": true,
    "detail": "schedule 37 RSL matches"
+  },
+  {
+   "t": "2026-12-07T22:50:10+00:00",
+   "source": "espn",
+   "ok": true,
+   "detail": "schedule 37 RSL matches"
+  },
+  {
+   "t": "2026-12-07T22:50:12+00:00",
+   "source": "espn",
+   "ok": true,
+   "detail": "539 events"
+  },
+  {
+   "t": "2026-12-07T22:50:15+00:00",
+   "source": "asa",
+   "ok": true,
+   "detail": "30 teams"
   }
  ],
- "updated_at": "2026-12-06T18:52:02+00:00"
+ "updated_at": "2026-12-07T22:50:15+00:00"
 }
